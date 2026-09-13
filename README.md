@@ -19,7 +19,7 @@
 | Project | What it does |
 |---|---|
 | [QYNTARA AI](https://github.com/Dass2023/QYNTARA-AI) | AI-driven 3D asset automation: prompts, images and scans to optimized, game-ready assets |
-| [Portfolio](https://github.com/Dass2023/Portfolio) | My portfolio website, built with Next.js |
+| [Portfolio](https://github.com/Dass2023/Portfolio) | Source of [arockiadass.in](https://www.arockiadass.in), my portfolio website built with Next.js |
 
 #### Find me
 
