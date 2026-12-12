@@ -27,6 +27,14 @@ Chennai, India · Open to Global Remote & Principal Leadership Roles (US / UK / 
 | **MaterialBridge AI** `v3.2.0-rc.1` *(Private)* | Unity 2022.3 LTS & Unity 6, C# (`275` scripts, `9` assemblies, UI Toolkit UXML/USS) | Enterprise Unity Material Compatibility Platform automating **Built-in ↔ URP ↔ HDRP ↔ Shader Graph** migrations with **92% migration effort reduction**, **SHA-256 atomic rollback** snapshots, **Quality Grades (`A+`–`F`)**, visual fidelity checks via **RAMS**, and `<10 ms` search across 10,000+ cataloged assets. | [Live Showcase](https://www.arockiadass.in) |
 
 ---
+### Published Technical Whitepapers (Zenodo & OpenAIRE)
+
+| System | Technical Whitepaper | Permanent DOI |
+| :--- | :--- | :--- |
+| **OPTIVERA 3D Studio** (`v1.1.9`) | Deterministic CAD-to-Real-Time 3D Pipeline & Quad-Meshing Architecture | <a href="https://doi.org/10.5281/zenodo.25111553"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25111553.svg" alt="DOI 10.5281/zenodo.25111553"></a> |
+| **Qyntara Nexus** (`v1.0.0`) | Air-Gapped Local-AI 3D Authoring, Quad-Topology & Multi-Engine QA Platform for Autodesk Maya | <a href="https://doi.org/10.5281/zenodo.25113771"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25113771.svg" alt="DOI 10.5281/zenodo.25113771"></a> |
+| **MaterialBridge AI** (`v3.2.0-rc.1`) | Enterprise Cross-Pipeline Material Migration & RAMS Validation Architecture for Unity | <a href="https://doi.org/10.5281/zenodo.25113885"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25113885.svg" alt="DOI 10.5281/zenodo.25113885"></a> |
+
 
 ### Additional Enterprise & R&D Systems
 
