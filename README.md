@@ -1,6 +1,7 @@
 # Arockiadass Devanesan (`AROCKIADASS-D`)
 
-**Principal Technical Artist | 3D Systems Architect, CAD-to-Real-Time Pipelines | XR & Digital Twins | 3D Tools & Automation**  
+**Principal Technical Artist | 3D Systems Architect, 
+CAD-to-Real-Time Pipelines | XR & Digital Twins | 3D Tools & Automation**  
 Chennai, India · Open to Global Remote & Principal Leadership Roles (US / UK / EU)
 
 <p>
